@@ -30,6 +30,7 @@ Laboratoire de recherche et d'enseignement — [Institut FEMTO-ST](https://www.f
 | [MP-BUT1-TP-Electronique-AOP-1](https://github.com/fpalmino-lab/MP-BUT1-TP-Electronique-AOP-1) | TP Électronique — Amplificateur Opérationnel |
 | [MP-BUT1-AOP-Principaux-Montages](https://github.com/fpalmino-lab/MP-BUT1-AOP-Principaux-Montages) | Principaux montages à ampli op |
 | [MP-BUT1-Diode-Diode-Zener](https://github.com/fpalmino-lab/MP-BUT1-Diode-Diode-Zener) | Diode et diode Zener |
+| [MP-BUT1-Transistor-Bipolaire](https://github.com/fpalmino-lab/MP-BUT1-Transistor-Bipolaire) | Transistor bipolaire |
 
 ### Journées Portes Ouvertes
 
